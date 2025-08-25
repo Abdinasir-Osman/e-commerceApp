@@ -1,0 +1,24 @@
+# Database Configuration
+DATABASE_URL=mysql+pymysql://username:password@localhost:3306/kabomart_db
+
+# JWT Configuration
+SECRET_KEY=your-secret-key-here
+ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=10080  # 7 days
+
+# File Upload Configuration
+UPLOAD_DIR=uploads
+MAX_FILE_SIZE=10485760  # 10MB
+
+# SMS/WhatsApp Configuration (Phase 2)
+SMS_API_KEY=your-sms-api-key
+SMS_API_SECRET=your-sms-api-secret
+
+# Payment Configuration (Phase 2)
+MOBILE_MONEY_API_KEY=your-mobile-money-api-key
+
+# Server Configuration
+DEBUG=True
+HOST=0.0.0.0
+PORT=8000
+
